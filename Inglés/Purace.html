@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Descubre Puracé - Turismo en Cauca</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-content">
+            <h1>🏔️ Puracé, Cauca</h1>
+            <p class="subtitle">Tierra de Volcanes, Aguas Termales y Naturaleza Exuberante</p>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#atractivos">Atractivos</a></li>
+            <li><a href="#informacion">Información</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="hero" id="inicio">
+        <div class="hero-content">
+            <img src="img/images.jpg" alt="">
+            <h2>Bienvenidos a Puracé</h2>
+            <p>Descubre la magia del Cauca</p>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container">
+        <!-- Introduction -->
+        <div class="intro">
+            <h2>Descubre Puracé</h2>
+            <p>Puracé es un municipio colombiano ubicado en el departamento del Cauca, reconocido por su riqueza natural, cultural y geológica. Hogar del Parque Nacional Natural Puracé y del imponente Volcán Puracé, este destino ofrece experiencias únicas para los amantes de la naturaleza, la aventura y el ecoturismo.</p>
+        </div>
+
+        <h2 class="section-title" id="atractivos">Sitios Turísticos</h2>
+
+        <!-- Attractions Grid -->
+        <div class="attractions-grid">
+            <!-- Volcán Puracé -->
+            <div class="attraction-card">
+                <div class="attraction-image volcan-purace">
+                    <img src="img/volcan.jpg" alt="">
+                </div>
+                <div class="attraction-content">
+                    <h3>Volcán Puracé</h3>
+                    <p> ⛰️ 4.646 m. s. n. m. <br>
+                        📍Puracé, Cauca
+                    </p>
+                    <button class="btn-ver-mas" onclick="openModal('volcan-purace')"> Ver más</button>
+                </div>
+            </div>
+
+            <!-- Termales de San Juan -->
+            <div class="attraction-card">
+                <div class="attraction-image termales-san-juan">
+                    <img src="img/SanJuan.webp" alt="">
+                </div>
+                <div class="attraction-content">
+                    <h3>Termales de San Juan</h3>
+                    <p>⛰️ 4.646 m. s. n. m. <br>
+                        📍Puracé, Cauca</p>
+                    <button class="btn-ver-mas" onclick="openModal('termales-san-juan')"> Ver más </button>
+                </div>
+            </div>
+
+            <!-- Parque Nacional Natural -->
+            <div class="attraction-card">
+                <div class="attraction-image parque-natural">
+                  <img src="img/PNN.jpg" alt="">
+                </div>
+                <div class="attraction-content">
+                    <h3>PNN Puracé</h3>
+                    <p>⛰️ 5.000 - 4.600 m. s. n. m. <br>
+                        📍Puracé, Cauca</p>
+                    <button class="btn-ver-mas" onclick="openModal('parque-natural')"> Ver más</button>
+                </div>
+            </div>
+
+            <!-- Cascada del Bedón -->
+            <div class="attraction-card">
+                <div class="attraction-image cascada-bedon">
+                   <img src="img/cascada.jpg" alt="">
+                </div>
+                <div class="attraction-content">
+                    <h3>Cascada del Bedón</h3>
+                    <p>⛰️ 4.5000 m. s. n. m. <br>
+                        📍Puracé, Cauca</p>
+                    <button class="btn-ver-mas" onclick="openModal('cascada-bedon')"> Ver más</button>
+                </div>
+            </div>
+
+            <!-- Laguna del Buey -->
+            <div class="attraction-card">
+                <div class="attraction-image laguna-buey">
+                    <img src="img/laguna.jpg" alt="">
+                </div>
+                <div class="attraction-content">
+                    <h3>Laguna del Buey</h3>
+                    <p>⛰️ 3.160 m. s. n. m. <br>
+                        📍Puracé, Cauca</p>
+                    <button class="btn-ver-mas" onclick="openModal('laguna-buey')"> Ver más</button>
+                </div>
+            </div>
+
+            <!-- Mirador del Cóndor -->
+            <div class="attraction-card">
+                <div class="attraction-image mirador-condor">
+                  <img src="img/condor" alt="">
+                </div>
+                <div class="attraction-content">
+                    <h3>Mirador del Cóndor</h3>
+                    <p>⛰️ 4.646 m s. n. m. <br>
+                        📍Puracé, Cauca</p>
+                    <button class="btn-ver-mas" onclick="openModal('mirador-condor')"> Ver más</button>
+                </div>
+            </div>
+
+            <!-- Cadena Volcánica -->
+            <div class="attraction-card">
+                <div class="attraction-image cadena-volcanica">
+                <img src="img/cadena2.jpg" alt="">
+                </div>
+                <div class="attraction-content">
+                    <h3>Cadena Volcánica</h3>
+                    <p></p>
+                    <button class="btn-ver-mas" onclick="openModal('cadena-volcanica')"> Ver más</button>
+                </div>
+            </div>
+
+            <!-- Minas de Azufre -->
+            <div class="attraction-card">
+                <div class="attraction-image minas-azufre">
+                    <img src="img/minas.avif" alt="">
+                </div>
+                <div class="attraction-content">
+                    <h3>Minas de Azufre</h3>
+                    <p>⛰️ 4.646 m s. n. m. <br>
+                        📍Puracé, Cauca.</p>
+                    <button class="btn-ver-mas" onclick="openModal('minas-azufre')"> Ver más</button>
+                </div>
+            </div>
+
+            <!-- Páramo de Puracé -->
+            <div class="attraction-card">
+                <div class="attraction-image paramo-purace">
+                   <img src="img/paramo.jpg" alt="">
+                </div>
+                <div class="attraction-content">
+                    <h3>Páramo de Puracé</h3>
+                    <p>⛰️ 4.646 m s. n. m. <br>
+                        📍Puracé, Cauca</p>
+                    <button class="btn-ver-mas" onclick="openModal('paramo-purace')"> Ver más</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Information Section -->
+    <div class="info-section" id="informacion">
+        <h2 class="section-title">Información Útil</h2>
+        <div class="info-grid">
+            <div class="info-card">
+                <div class="icon">🌡️</div>
+                <h3>Clima</h3>
+                <p>Temperatura promedio de 8-12°C. Clima de páramo con posibles lluvias. Se recomienda llevar ropa abrigada e impermeable.</p>
+            </div>
+
+            <div class="info-card">
+                <div class="icon">🚗</div>
+                <h3>Cómo Llegar</h3>
+                <p>Desde Popayán: 1 hora por carretera pavimentada. Vía terrestre accesible desde el centro del Cauca.</p>
+            </div>
+
+            <div class="info-card">
+                <div class="icon">🏨</div>
+                <h3>Hospedaje</h3>
+                <p>Opciones de hoteles, cabañas y camping. Hospedajes con aguas termales disponibles en la zona.</p>
+            </div>
+
+            <div class="info-card">
+                <div class="icon">🎒</div>
+                <h3>Recomendaciones</h3>
+                <p>Llevar bloqueador solar, ropa térmica, zapatos de montaña y documentos de identidad. Respetar las normas del parque natural.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODALES -->
+    <!-- Modal Volcán Puracé -->
+    <div id="modal-volcan-purace" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('volcan-purace')">&times;</button>
+            
+            <div class="carousel">
+                <div class="carousel-inner" id="carousel-volcan-purace">
+                    <div class="carousel-item">
+                        <img src="img/volcan.jpg" alt="Volcán Puracé 1">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="img/volcan.jpg" alt="Volcán Puracé 2">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="img/volcan.jpg" alt="Volcán Puracé 3">
+                    </div>
+                </div>
+                <button class="carousel-btn prev" onclick="moveCarousel('volcan-purace', -1)">‹</button>
+                <button class="carousel-btn next" onclick="moveCarousel('volcan-purace', 1)">›</button>
+                <div class="carousel-indicators" id="indicators-volcan-purace"></div>
+            </div>
+
+            <div class="modal-body">
+                <div class="modal-header">
+                    <h2 class="modal-title">Volcán Puracé</h2>
+                    <p class="modal-subtitle">Uno de los volcanes más activos de Colombia</p>
+                </div>
+
+                <div class="tabs">
+                    <button class="tab active" onclick="showTab('volcan-purace', 'descripcion')">📋 Descripción</button>
+                    <button class="tab" onclick="showTab('volcan-purace', 'hospedajes')">🏨 Hospedajes</button>
+                    <button class="tab" onclick="showTab('volcan-purace', 'restaurantes')">🍽️ Restaurantes</button>
+                    <button class="tab" onclick="showTab('volcan-purace', 'como-llegar')">🗺️ Cómo Llegar</button>
+                </div>
+
+                <div id="tab-volcan-purace-descripcion" class="tab-content active">
+                    <div class="info-section">
+                        <h3>Sobre el Volcán Puracé</h3>
+                        <p>El Volcán Puracé, con una altitud de 4.646 metros sobre el nivel del mar, es uno de los volcanes más activos de Colombia y una de las principales atracciones del Parque Nacional Natural Puracé.</p>
+                    </div>
+
+                    <div class="info-grid-modal">
+                        <div class="info-card-modal">
+                            <h4>🌡️ Temperatura</h4>
+                            <p>Entre 2°C y 8°C en la cumbre.</p>
+                        </div>
+                        <div class="info-card-modal">
+                            <h4>⏱️ Duración</h4>
+                            <p>Ascenso: 4-6 horas. Descenso: 2-4 horas.</p>
+                        </div>
+                        <div class="info-card-modal">
+                            <h4>💪 Dificultad</h4>
+                            <p>Alta. Requiere buena condición física.</p>
+                        </div>
+                        <div class="info-card-modal">
+                            <h4>🎒 Recomendaciones</h4>
+                            <p>Guía certificado, ropa térmica, protector solar.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="tab-volcan-purace-hospedajes" class="tab-content">
+                    <div class="place-item">
+                        <div class="place-header">
+                            <h4 class="place-name">Hotel Puracé</h4>
+                            <span class="place-rating">⭐ 4.5</span>
+                        </div>
+                        <p class="place-description">Hotel acogedor con aguas termales propias y vista al volcán.</p>
+                        <div class="place-info">
+                            <span>📍 Vía Popayán-Puracé Km 23</span>
+                            <span>💰 $150.000 - $250.000 COP/noche</span>
+                        </div>
+                    </div>
+
+                    <div class="place-item">
+                        <div class="place-header">
+                            <h4 class="place-name">Cabañas Los Frailejones</h4>
+                            <span class="place-rating">⭐ 4.3</span>
+                        </div>
+                        <p class="place-description">Cabañas rústicas en medio del páramo.</p>
+                        <div class="place-info">
+                            <span>📍 Sector Pilimbalá</span>
+                            <span>💰 $120.000 - $200.000 COP/noche</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="tab-volcan-purace-restaurantes" class="tab-content">
+                    <div class="place-item">
+                        <div class="place-header">
+                            <h4 class="place-name">Restaurante El Volcán</h4>
+                            <span class="place-rating">⭐ 4.6</span>
+                        </div>
+                        <p class="place-description">Comida típica caucana. Especialidad en trucha y cuy.</p>
+                        <div class="place-info">
+                            <span>📍 Centro de Puracé</span>
+                            <span>💰 $25.000 - $45.000 COP</span>
+                        </div>
+                    </div>
+
+                    <div class="place-item">
+                        <div class="place-header">
+                            <h4 class="place-name">Café del Páramo</h4>
+                            <span class="place-rating">⭐ 4.4</span>
+                        </div>
+                        <p class="place-description">Café artesanal con productos de la región.</p>
+                        <div class="place-info">
+                            <span>📍 Vía Principal</span>
+                            <span>💰 $10.000 - $25.000 COP</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="tab-volcan-purace-como-llegar" class="tab-content">
+                    <div class="info-card-modal">
+                        <h4>🚗 Desde Popayán</h4>
+                        <p><strong>Distancia:</strong> 50 km aproximadamente</p>
+                        <p><strong>Tiempo:</strong> 1 hora y 15 minutos</p>
+                        <p><strong>Ruta:</strong> Tomar la vía Popayán - La Plata hasta el desvío hacia Puracé.</p>
+                    </div>
+
+                    <div class="info-card-modal">
+                        <h4>🚌 Transporte Público</h4>
+                        <p>Buses desde el Terminal de Popayán cada hora.</p>
+                        <p><strong>Costo:</strong> $12.000 - $15.000 COP</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Termales de San Juan -->
+    <div id="modal-termales-san-juan" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('termales-san-juan')">&times;</button>
+            
+            <div class="carousel">
+                <div class="carousel-inner" id="carousel-termales-san-juan">
+                    <div class="carousel-item">
+                        <img src="img/SanJuan.webp" alt="Termales 1">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="img/SanJuan.webp" alt="Termales 2">
+                    </div>
+                </div>
+                <button class="carousel-btn prev" onclick="moveCarousel('termales-san-juan', -1)">‹</button>
+                <button class="carousel-btn next" onclick="moveCarousel('termales-san-juan', 1)">›</button>
+                <div class="carousel-indicators" id="indicators-termales-san-juan"></div>
+            </div>
+
+            <div class="modal-body">
+                <div class="modal-header">
+                    <h2 class="modal-title">Termales de San Juan</h2>
+                    <p class="modal-subtitle">Aguas termales naturales con propiedades terapéuticas</p>
+                </div>
+
+                <div class="tabs">
+                    <button class="tab active" onclick="showTab('termales-san-juan', 'descripcion')">📋 Descripción</button>
+                    <button class="tab" onclick="showTab('termales-san-juan', 'hospedajes')">🏨 Hospedajes</button>
+                    <button class="tab" onclick="showTab('termales-san-juan', 'restaurantes')">🍽️ Restaurantes</button>
+                    <button class="tab" onclick="showTab('termales-san-juan', 'como-llegar')">🗺️ Cómo Llegar</button>
+                </div>
+
+                <div id="tab-termales-san-juan-descripcion" class="tab-content active">
+                    <div class="info-section">
+                        <h3>Sobre las Termales de San Juan</h3>
+                        <p>Las Termales de San Juan son piscinas naturales de aguas termales ricas en minerales, alimentadas por la actividad volcánica de la región. Sus propiedades terapéuticas son ideales para la relajación y el bienestar.</p>
+                    </div>
+
+                    <div class="info-grid-modal">
+                        <div class="info-card-modal">
+                            <h4>🌡️ Temperatura</h4>
+                            <p>Entre 38°C y 45°C</p>
+                        </div>
+                        <div class="info-card-modal">
+                            <h4>💰 Costo</h4>
+                            <p>$15.000 - $25.000 COP</p>
+                        </div>
+                        <div class="info-card-modal">
+                            <h4>🕐 Horario</h4>
+                            <p>8:00 AM - 6:00 PM</p>
+                        </div>
+                        <div class="info-card-modal">
+                            <h4>✨ Beneficios</h4>
+                            <p>Relajación muscular, mejora circulación</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="tab-termales-san-juan-hospedajes" class="tab-content">
+                    <div class="place-item">
+                        <div class="place-header">
+                            <h4 class="place-name">Hotel Termales San Juan</h4>
+                            <span class="place-rating">⭐ 4.7</span>
+                        </div>
+                        <p class="place-description">Hotel junto a las termales con acceso directo.</p>
+                        <div class="place-info">
+                            <span>📍 Termales San Juan</span>
+                            <span>💰 $180.000 - $300.000 COP/noche</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="tab-termales-san-juan-restaurantes" class="tab-content">
+                    <div class="place-item">
+                        <div class="place-header">
+                            <h4 class="place-name">Restaurante Termales</h4>
+                            <span class="place-rating">⭐ 4.4</span>
+                        </div>
+                        <p class="place-description">Comida típica y platos a la carta.</p>
+                        <div class="place-info">
+                            <span>📍 En el complejo termal</span>
+                            <span>💰 $20.000 - $40.000 COP</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="tab-termales-san-juan-como-llegar" class="tab-content">
+                    <div class="info-card-modal">
+                        <h4>🚗 Desde Popayán</h4>
+                        <p><strong>Distancia:</strong> 28 km</p>
+                        <p><strong>Tiempo:</strong> 45 minutos</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modales adicionales con estructura similar... -->
+
+        <!-- Modal Parque Nacional Natural Puracé -->
+    <div id="modal-parque-natural" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('parque-natural')">&times;</button>
+            
+            <div class="carousel">
+                <div class="carousel-inner" id="carousel-parque-natural">
+                    <div class="carousel-item">
+                        <img src="img/PNN.jpg" alt="Parque Nacional Natural Puracé 1">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="img/pnn2.jpg" alt="Parque Nacional Natural Puracé 2">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="img/pnn3.jpg" alt="Parque Nacional Natural Puracé 3">
+                    </div>
+                </div>
+                <button class="carousel-btn prev" onclick="moveCarousel('parque-natural', -1)">‹</button>
+                <button class="carousel-btn next" onclick="moveCarousel('parque-natural', 1)">›</button>
+                <div class="carousel-indicators" id="indicators-parque-natural"></div>
+            </div>
+
+            <div class="modal-body">
+                <div class="modal-header">
+                    <h2 class="modal-title">Parque Nacional Natural Puracé</h2>
+                    <p class="modal-subtitle">Un santuario natural lleno de biodiversidad y paisajes únicos</p>
+                </div>
+
+                <div class="tabs">
+                    <button class="tab active" onclick="showTab('parque-natural', 'descripcion')">📋 Descripción</button>
+                    <button class="tab" onclick="showTab('parque-natural', 'hospedajes')">🏨 Hospedajes</button>
+                    <button class="tab" onclick="showTab('parque-natural', 'restaurantes')">🍽️ Restaurantes</button>
+                    <button class="tab" onclick="showTab('parque-natural', 'como-llegar')">🗺️ Cómo Llegar</button>
+                </div>
+
+                <div id="tab-parque-natural-descripcion" class="tab-content active">
+                    <div class="info-section">
+                        <h3>Sobre el Parque Nacional Natural Puracé</h3>
+                        <p>Este parque es uno de los más emblemáticos del suroccidente colombiano. Alberga páramos, volcanes, cascadas y una gran diversidad de flora y fauna, incluyendo el majestuoso cóndor de los Andes. Es un lugar sagrado para la comunidad indígena Kokonuko y ofrece rutas de senderismo ecológico y avistamiento de aves.</p>
+                    </div>
+
+                    <div class="info-grid-modal">
+                        <div class="info-card-modal"><h4>🌳 Área</h4><p>91.843,72 hectáreas</p></div>
+                        <div class="info-card-modal"><h4>🐦 Fauna destacada</h4><p>Cóndor andino, oso de anteojos, venado de páramo, danta...</p></div>
+                        <div class="info-card-modal"><h4>🌡️ Clima</h4><p>Entre 8°C y 12°C</p></div>
+                        <div class="info-card-modal"><h4>🎒 Actividades</h4><p>Senderismo, fotografía, observación de aves y termales</p></div>
+                    </div>
+                </div>
+
+                <div id="tab-parque-natural-hospedajes" class="tab-content">
+                    <div class="place-item">
+                        <div class="place-header"><h4 class="place-name">Cabañas la marquesa </h4><span class="place-rating">⭐ 4.5</span></div>
+                        <p class="place-description">Alojamiento ecológico con energía solar y vistas al páramo.</p>
+                        <div class="place-info"><span>📍 Sector Purace</span><span>💰 $160.000 - $250.000 COP/noche</span></div>
+                    </div>
+                </div>
+
+                <div id="tab-parque-natural-restaurantes" class="tab-content">
+                    <div class="place-item">
+                        <div class="place-header"><h4 class="place-name">Restaurante Buen Dia Purace</h4><span class="place-rating">⭐ 4.3</span></div>
+                        <p class="place-description">Comida tradicional del Cauca preparada por comunidades locales.</p>
+                        <div class="place-info"><span>📍 Purace Cauca</span><span>💰 $20.000 - $60.000 COP</span></div>
+                    </div>
+                </div>
+
+                <div id="tab-parque-natural-como-llegar" class="tab-content">
+                    <div class="info-card-modal">
+                        <h4>🚗 Desde Popayán</h4>
+                        <p><strong>Distancia:</strong> 45 km</p>
+                        <p><strong>Tiempo:</strong> 2 horas</p>
+                        <p><strong>Ruta:</strong> Vía Popayán - Puracé, desvío al sector de Pilimbalá.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Modal Cascada del Bedón -->
+    <div id="modal-cascada-bedon" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('cascada-bedon')">&times;</button>
+
+            <div class="carousel">
+                <div class="carousel-inner" id="carousel-cascada-bedon">
+                    <div class="carousel-item"><img src="img/cascada.jpg" alt="Cascada del Bedón 1"></div>
+                    <div class="carousel-item"><img src="img/cascada2.jpg" alt="Cascada del Bedón 2"></div>
+                </div>
+                <button class="carousel-btn prev" onclick="moveCarousel('cascada-bedon', -1)">‹</button>
+                <button class="carousel-btn next" onclick="moveCarousel('cascada-bedon', 1)">›</button>
+                <div class="carousel-indicators" id="indicators-cascada-bedon"></div>
+            </div>
+
+            <div class="modal-body">
+                <div class="modal-header">
+                    <h2 class="modal-title">Cascada del Bedón</h2>
+                    <p class="modal-subtitle">Una impresionante caída de agua en medio del bosque andino</p>
+                </div>
+
+                <div class="tabs">
+                    <button class="tab active" onclick="showTab('cascada-bedon', 'descripcion')">📋 Descripción</button>
+                    <button class="tab" onclick="showTab('cascada-bedon', 'hospedajes')">🏨 Hospedajes</button>
+                    <button class="tab" onclick="showTab('cascada-bedon', 'restaurantes')">🍽️ Restaurantes</button>
+                    <button class="tab" onclick="showTab('cascada-bedon', 'como-llegar')">🗺️ Cómo Llegar</button>
+                </div>
+
+                <div id="tab-cascada-bedon-descripcion" class="tab-content active">
+                    <div class="info-section">
+                        <h3>Sobre la Cascada del Bedón</h3>
+                        <p>La Cascada del Bedón es una de las joyas naturales del municipio de Puracé. Su caída de más de 8 metros de altura crea un paisaje espectacular rodeado de vegetación exuberante, ideal para los amantes de la fotografía y la naturaleza.</p>
+                    </div>
+
+                    <div class="info-grid-modal">
+                        <div class="info-card-modal"><h4>💧 Altura</h4><p>8 metros aproximadamente</p></div>
+                        <div class="info-card-modal"><h4>🌿 Entorno</h4><p>Bosque andino y formaciones rocosas</p></div>
+                        <div class="info-card-modal"><h4>🎒 Actividades</h4><p>Senderismo, observación de aves y picnic</p></div>
+                        <div class="info-card-modal"><h4>⚠️ Recomendaciones</h4><p>Usar calzado antideslizante y evitar el baño en época de lluvias.</p></div>
+                    </div>
+                </div>
+
+                <div id="tab-cascada-bedon-hospedajes" class="tab-content">
+                    <div class="place-item">
+                        <div class="place-header"><h4 class="place-name">Parador Restaurante Y Cafetería La Boyana</h4><span class="place-rating">⭐ 4.4</span></div>
+                        <p class="place-description">Cabañas rurales con vista a la montaña y fogatas nocturnas.</p>
+                        <div class="place-info"><span>📍 A 2 km de la cascada</span><span>💰 $130.000 - $200.000 COP/noche</span></div>
+                    </div>
+                </div>
+
+                <div id="tab-cascada-bedon-restaurantes" class="tab-content">
+                    <div class="place-item">
+                        <div class="place-header"><h4 class="place-name">Parador Restaurante Y Cafetería La Boyana</h4><span class="place-rating">⭐ 4.5</span></div>
+                        <p class="place-description">Comida tradicional de la zona .</p>
+                        <div class="place-info"><span>📍 via Purace</span><span>💰 $25.000 - $60.000 COP</span></div>
+                    </div>
+                </div>
+
+                <div id="tab-cascada-bedon-como-llegar" class="tab-content">
+                    <div class="info-card-modal">
+                        <h4>🚗 Desde Puracé</h4>
+                        <p><strong>Distancia:</strong> 51 km</p>
+                        <p><strong>Tiempo:</strong> 2 horas</p>
+                        <p><strong>Ruta:</strong> saliendo de popayan via al departamento del Huila hacia San Jose de Isnos.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Modal Laguna del Buey -->
+    <div id="modal-laguna-buey" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('laguna-buey')">&times;</button>
+
+            <div class="carousel">
+                <div class="carousel-inner" id="carousel-laguna-buey">
+                    <div class="carousel-item"><img src="img/laguna.jpg" alt="Laguna del Buey 1"></div>
+                    <div class="carousel-item"><img src="img/laguna2.jpg" alt="Laguna del Buey 2"></div>
+                </div>
+                <button class="carousel-btn prev" onclick="moveCarousel('laguna-buey', -1)">‹</button>
+                <button class="carousel-btn next" onclick="moveCarousel('laguna-buey', 1)">›</button>
+                <div class="carousel-indicators" id="indicators-laguna-buey"></div>
+            </div>
+
+            <div class="modal-body">
+                <div class="modal-header">
+                    <h2 class="modal-title">Laguna del Buey</h2>
+                    <p class="modal-subtitle">La Laguna del Buey es un acumulamiento de agua ubicado en Colombia, situado entre los departamentos del Cauca y Huila, específicamente entre los municipios de Puracé y San Agustín, sobre el Macizo Colombiano </p>
+                </div>
+
+                <div class="tabs">
+                    <button class="tab active" onclick="showTab('laguna-buey', 'descripcion')">📋 Descripción</button>
+                    <button class="tab" onclick="showTab('laguna-buey', 'hospedajes')">🏨 Hospedajes</button>
+                    <button class="tab" onclick="showTab('laguna-buey', 'restaurantes')">🍽️ Restaurantes</button>
+                    <button class="tab" onclick="showTab('laguna-buey', 'como-llegar')">🗺️ Cómo Llegar</button>
+                </div>
+
+                <div id="tab-laguna-buey-descripcion" class="tab-content active">
+                    <div class="info-section">
+                        <h3>Sobre la Laguna del Buey</h3>
+                        <p>La Laguna del Buey es una laguna de origen volcánico ubicada en las alturas del Parque Nacional Natural Puracé. Es considerada un sitio sagrado por las comunidades indígenas y un destino ideal para caminatas ecológicas y observación de fauna.</p>
+                    </div>
+
+                    <div class="info-grid-modal">
+                        <div class="info-card-modal"><h4>📏 Altitud</h4><p>(60.7 km) m s. n. m.</p></div>
+                        <div class="info-card-modal"><h4>💧 Origen</h4><p>Volcánico-glaciar</p></div>
+                        <div class="info-card-modal"><h4>🌿 Entorno</h4><p>Páramo alto andino con frailejones y líquenes</p></div>
+                        <div class="info-card-modal"><h4>🎒 Actividades</h4><p>Senderismo, fotografía y turismo espiritual</p></div>
+                    </div>
+                </div>
+
+                <div id="tab-laguna-buey-hospedajes" class="tab-content">
+                    <div class="place-item">
+                        <div class="place-header"><h4 class="place-name">Cabañas El Buey</h4><span class="place-rating">⭐ 4.6</span></div>
+                        <p class="place-description">Alojamiento rural con chimenea y acceso guiado a la laguna.</p>
+                        <div class="place-info"><span>📍 Sector Laguna del Buey</span><span>💰 $140.000 - $220.000 COP/noche</span></div>
+                    </div>
+                </div>
+
+                <div id="tab-laguna-buey-restaurantes" class="tab-content">
+                    <div class="place-item">
+                        <div class="place-header"><h4 class="place-name">Parador Restaurante Y Cafetería La Boyana</h4><span class="place-rating">⭐ 4.5</span></div>
+                        <p class="place-description">Bebidas calientes, postres artesanales y comida típica de montaña.</p>
+                        <div class="place-info"><span>📍 Purace Cauca</span><span>💰 $15.000 - $50.000 COP</span></div>
+                    </div>
+                </div>
+
+                <div id="tab-laguna-buey-como-llegar" class="tab-content">
+                    <div class="info-card-modal">
+                        <h4>🚶 Desde el Parque Puracé</h4>
+                        <p><strong>Distancia:</strong> 5 km por sendero ecológico</p>
+                        <p><strong>Tiempo:</strong> 1 hora y 30 minutos de caminata</p>
+                        <p><strong>Recomendación:</strong> Ir con guía local y respetar el entorno natural y espiritual.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Más modales para Mirador del Cóndor, Cadena Volcánica, Minas de Azufre, Páramo de Puracé... -->
+         <!-- Modal Volcán Puracé -->
+    <div id="modal-mirador-condor" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('mirador-condor')">&times;</button>
+            
+            <div class="carousel">
+                <div class="carousel-inner" id="carousel-mirador-condor">
+                    <div class="carousel-item">
+                        <img src="img/condor1.jpg" alt="mirador-condor 1">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="img/condor2.jpg" alt="mirador-condor2">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="img/condor5.jpg" alt="mirador-condor 3">
+                    </div>
+                </div>
+                <button class="carousel-btn prev" onclick="moveCarousel('mirador-condor', -1)">‹</button>
+                <button class="carousel-btn next" onclick="moveCarousel('mirador-condor', 1)">›</button>
+                <div class="carousel-indicators" id="indicators-mirador-condor"></div>
+            </div>
+
+            <div class="modal-body">
+                <div class="modal-header">
+                    <h2 class="modal-title">Mirador El Condor</h2>
+                    <p class="modal-subtitle">Avistamiento del Cóndor... Parque Nacional Natural Puracé</p>
+                </div>
+
+                <div class="tabs">
+                    <button class="tab active" onclick="showTab('mirador-condor', 'descripcion')">📋 Descripción</button>
+                    <button class="tab" onclick="showTab('mirador-condor', 'hospedajes')">🏨 Hospedajes</button>
+                    <button class="tab" onclick="showTab('mirador-condor', 'restaurantes')">🍽️ Restaurantes</button>
+                    <button class="tab" onclick="showTab('mirador-condor', 'como-llegar')">🗺️ Cómo Llegar</button>
+                </div>
+
+                <div id="tab-mirador-condor-descripcion" class="tab-content active">
+                    <div class="info-section">
+                        <h3>Mirador Piedra Del Condor</h3>
+                        <p>El cóndor andino, ​también conocido como cóndor de los Andes o simplemente cóndor, ​ es una especie de ave de la familia Cathartidae, ​que habita en la cordillera de los Andes.Conocido como: “amo y señor de las alturas o mensajero del sol”, símbolo de libertad y pureza.
+En el resguardo indígena de Puracé, desde hace más de doce (12) años se viene adelantando la repoblación de la especie, igualmente  se puede hacer avistamiento a la largo del majestuoso cañón del Río San Francisco, conocido comúnmente con el refugio del cóndor de los Andes. </p>
+                    </div>
+
+                    <div class="info-grid-modal">
+                        <div class="info-card-modal">
+                            <h4>🌡️ Temperatura</h4>
+                            <p>Entre 2°C y 8°C .</p>
+                        </div>
+                        <div class="info-card-modal">
+                            <h4>⏱️ Duración</h4>
+                            <p>A tan solo 100mts de la via principal</p>
+                        </div>
+                        <div class="info-card-modal">
+                            <h4>💪 Dificultad</h4>
+                            <p>Apto para toda la comunidad</p>
+                        </div>
+                        <div class="info-card-modal">
+                            <h4>🎒 Recomendaciones</h4>
+                            <p>Guía certificado, ropa térmica, protector solar.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="tab-mirador-condor-hospedajes" class="tab-content">
+                    <div class="place-item">
+                        <div class="place-header">
+                            <h4 class="place-name">Hotel Puracé</h4>
+                            <span class="place-rating">⭐ 4.5</span>
+                        </div>
+                        <p class="place-description">Hotel Jardin Del Condor.</p>
+                        <div class="place-info">
+                            <span>📍 Puracé </span>
+                            <span>💰 $150.000 - $250.000 COP/noche</span>
+                        </div>
+                    </div>
+
+                    <div class="place-item">
+                        <div class="place-header">
+                            <h4 class="place-name">Cabañas Los Frailejones</h4>
+                            <span class="place-rating">⭐ 4.3</span>
+                        </div>
+                        <p class="place-description">Cabañas rústicas en medio del páramo.</p>
+                        <div class="place-info">
+                            <span>📍 Sector Pilimbalá</span>
+                            <span>💰 $120.000 - $200.000 COP/noche</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="tab-mirador-condor-restaurantes" class="tab-content">
+                    <div class="place-item">
+                        <div class="place-header">
+                            <h4 class="place-name">Restaurante El Volcán</h4>
+                            <span class="place-rating">⭐ 4.6</span>
+                        </div>
+                        <p class="place-description">Comida típica caucana. Especialidad en trucha .</p>
+                        <div class="place-info">
+                            <span>📍 Centro de Puracé</span>
+                            <span>💰 $25.000 - $45.000 COP</span>
+                        </div>
+                    </div>
+
+                    <div class="place-item">
+                        <div class="place-header">
+                            <h4 class="place-name">Café del Páramo</h4>
+                            <span class="place-rating">⭐ 4.4</span>
+                        </div>
+                        <p class="place-description">Café artesanal con productos de la región.</p>
+                        <div class="place-info">
+                            <span>📍 Vía Principal</span>
+                            <span>💰 $10.000 - $25.000 COP</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="tab-mirador-condor-como-llegar" class="tab-content">
+                    <div class="info-card-modal">
+                        <h4>🚗 Desde Popayán</h4>
+                        <p><strong>Distancia:</strong> 50 km aproximadamente</p>
+                        <p><strong>Tiempo:</strong> 1 hora y 15 minutos</p>
+                        <p><strong>Ruta:</strong> Tomar la vía Popayán - La Plata hasta el desvío hacia Puracé.</p>
+                    </div>
+
+                    <div class="info-card-modal">
+                        <h4>🚌 Transporte Público</h4>
+                        <p>Buses desde el Terminal de Popayán cada hora.</p>
+                        <p><strong>Costo:</strong> $12.000 - $15.000 COP</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <div id="modal-cadena-volcanica" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('cadena-volcanica')">&times;</button>
+            
+            <div class="carousel">
+                <div class="carousel-inner" id="carousel-cadena-volcanica">
+                    <div class="carousel-item">
+                        <img src="img/cadena2.jpg" alt="cadena-volcanica 1">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="img/cadena3.jpg" alt="cadena-volcanica2">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="img/cadena4.jpg" alt="cadena-volcanica 3">
+                    </div>
+                </div>
+                <button class="carousel-btn prev" onclick="moveCarousel('cadena-volcanica', -1)">‹</button>
+                <button class="carousel-btn next" onclick="moveCarousel('cadena-volcanica', 1)">›</button>
+                <div class="carousel-indicators" id="indicators-cadena-volcanica"></div>
+            </div>
+
+            <div class="modal-body">
+                <div class="modal-header">
+                    <h2 class="modal-title">Cadena Volcanica Los KokonuKos</h2>
+                    <p class="modal-subtitle">La cadena volcánica de los Coconucos, también conocida como Serranía de los Coconucos y abreviadamente como Coconucos, es una agrupación de más de doce volcanes geográficamente próximos alineados con una orientación N40° W, entre los que están Puracé, Piocolló, Curiquinga, Paletará, Calambás, Quintín, Chaka, Killa, Manchagara, Pan de Azúcar, Pukará, Amancay y Piki. El único activo es el Puracé, que es el más joven y septentrional de la cadena.</p>
+                </div>
+
+                <div class="tabs">
+                    <button class="tab active" onclick="showTab('cadena-volcanica', 'descripcion')">📋 Descripción</button>
+                    <button class="tab" onclick="showTab('cadena-volcanica', 'hospedajes')">🏨 Hospedajes</button>
+                    <button class="tab" onclick="showTab('cadena-volcanica', 'restaurantes')">🍽️ Restaurantes</button>
+                    <button class="tab" onclick="showTab('cadena-volcanica', 'como-llegar')">🗺️ Cómo Llegar</button>
+                </div>
+
+                
+                    <div class="info-grid-modal">
+                        <div class="info-card-modal">
+                            <h4>🌡️ Temperatura</h4>
+                            <p>Entre 2°C y 8°C .</p>
+                        </div>
+                        <div class="info-card-modal">
+                            <h4>⏱️ Duración</h4>
+                            <p>5 dias aprox</p>
+                        </div>
+                        <div class="info-card-modal">
+                            <h4>💪 Dificultad</h4>
+                            <p></p>supervivencia de alta montaña
+                        </div>
+                        <div class="info-card-modal">
+                            <h4>🎒 Recomendaciones</h4>
+                            <p>Guía certificado, ropa térmica, protector solar.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="tab-cadena-volcanica-hospedajes" class="tab-content">
+                    <div class="place-item">
+                        <div class="place-header">
+                            <h4 class="place-name">Hotel Puracé</h4>
+                            <span class="place-rating">⭐ 4.5</span>
+                        </div>
+                        <p class="place-description">Hotel Jardin Del Condor.</p>
+                        <div class="place-info">
+                            <span>📍 Puracé </span>
+                            <span>💰 $150.000 - $250.000 COP/noche</span>
+                        </div>
+                    </div>
+
+                    <div class="place-item">
+                        <div class="place-header">
+                            <h4 class="place-name">Cabañas Los Frailejones</h4>
+                            <span class="place-rating">⭐ 4.3</span>
+                        </div>
+                        <p class="place-description">Cabañas rústicas en medio del páramo.</p>
+                        <div class="place-info">
+                            <span>📍 Sector Pilimbalá</span>
+                            <span>💰 $120.000 - $200.000 COP/noche</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="tab-cadena-volcanica-restaurantes" class="tab-content">
+                    <div class="place-item">
+                        <div class="place-header">
+                            <h4 class="place-name">Restaurante El Volcán</h4>
+                            <span class="place-rating">⭐ 4.6</span>
+                        </div>
+                        <p class="place-description">Comida típica caucana. Especialidad en trucha .</p>
+                        <div class="place-info">
+                            <span>📍 Centro de Puracé</span>
+                            <span>💰 $25.000 - $45.000 COP</span>
+                        </div>
+                    </div>
+
+                    <div class="place-item">
+                        <div class="place-header">
+                            <h4 class="place-name">Café del Páramo</h4>
+                            <span class="place-rating">⭐ 4.4</span>
+                        </div>
+                        <p class="place-description">Café artesanal con productos de la región.</p>
+                        <div class="place-info">
+                            <span>📍 Vía Principal</span>
+                            <span>💰 $10.000 - $25.000 COP</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="tab-cadena-volcanica-como-llegar" class="tab-content">
+                    <div class="info-card-modal">
+                        <h4>🚗 Desde Popayán</h4>
+                        <p><strong>Distancia:</strong> 50 km aproximadamente</p>
+                        <p><strong>Tiempo:</strong> 1 hora y 15 minutos</p>
+                        <p><strong>Ruta:</strong> Tomar la vía Popayán - La Plata hasta el desvío hacia Puracé.</p>
+                    </div>
+
+                    <div class="info-card-modal">
+                        <h4>🚌 Transporte Público</h4>
+                        <p>Buses desde el Terminal de Popayán cada hora.</p>
+                        <p><strong>Costo:</strong> $12.000 - $15.000 COP</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+      
+    <!-- Footer -->
+    <footer id="contacto">
+        <p><strong>Contacto de Información Turística</strong></p>
+        <p>📍 Municipio de Puracé, Cauca, Colombia</p>
+        <p>🌐 Visita el Cauca y descubre sus maravillas naturales</p>
+        <p style="margin-top: 1rem; opacity: 0.8;">© 2025 Turismo Puracé - Descubre la naturaleza del Cauca</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
